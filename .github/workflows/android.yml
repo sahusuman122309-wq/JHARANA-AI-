@@ -15,7 +15,7 @@ jobs:
       - name: Extract project
         run: |
           mkdir jharana
-          unzip "JharanaAI_AndroidStudio_Source (1).zip" -d jharana
+          unzip "JharanaAI_AndroidStudio_Source_fixed (1).zip" -d jharana
 
       - name: Setup Java
         uses: actions/setup-java@v4
